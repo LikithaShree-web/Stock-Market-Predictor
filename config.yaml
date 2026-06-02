@@ -1,0 +1,30 @@
+# Stock Predictor Configuration
+data:
+  ticker: "AAPL"
+  start_date: "2015-01-01"
+  end_date: "2024-01-01"
+  test_split: 0.2
+
+features:
+  ma_short_window: 5
+  ma_long_window: 10
+  rsi_window: 14
+  volatility_window: 5
+  momentum_window: 5
+
+model:
+  random_forest:
+    n_estimators: 100
+    max_depth: 5
+    random_state: 42
+  gradient_boosting:
+    n_estimators: 100
+    random_state: 42
+
+trading:
+  initial_capital: 10000
+  commission_percent: 0.001
+
+visualization:
+  figsize: [14, 7]
+  style: "seaborn-v0_8-darkgrid"
